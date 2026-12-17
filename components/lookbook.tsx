@@ -2,26 +2,26 @@ import Image from 'next/image'
 
 const looks = [
   {
-    src: '/images/lookbook/look-1.png',
-    alt: 'Siyah oversize kıyafetler giyen üç model, Galata merdivenlerinde',
-    caption: 'Galata Merdivenleri',
+    src: 'https://images.pexels.com/photos/6207032/pexels-photo-6207032.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    alt: 'Şık sokak kombini giyen model, arnavut kaldırımlı tarihi sokakta',
+    caption: 'Tarihi Yarımada',
     className: 'md:col-span-5 md:row-span-2 aspect-[4/5] md:aspect-auto',
   },
   {
-    src: '/images/lookbook/look-2.png',
-    alt: 'Hoodie ve eşofman giyen model, Boğaz vapurunda İstanbul silüeti önünde',
-    caption: 'Boğaz Hattı',
+    src: 'https://images.pexels.com/photos/38212154/pexels-photo-38212154.jpeg?auto=compress&cs=tinysrgb&w=1400',
+    alt: 'Kentsel moda kombini giyen model, Galata Kulesi önünde',
+    caption: 'Galata',
     className: 'md:col-span-7 aspect-[3/2]',
   },
   {
-    src: '/images/lookbook/look-3.png',
-    alt: 'Grafik tişört ve kargo pantolon giyen model, kapalı çarşı pasajında yürürken',
+    src: 'https://images.pexels.com/photos/4065842/pexels-photo-4065842.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    alt: 'Grafik tişört ve sokak kombini giyen model, duvar yazılı kapı önünde',
     caption: 'Kapalı Çarşı',
     className: 'md:col-span-4 aspect-[4/5]',
   },
   {
-    src: '/images/lookbook/look-4.png',
-    alt: 'Örgü hırka ve bere giyen model, gece Karaköy sokağında',
+    src: 'https://images.pexels.com/photos/30257616/pexels-photo-30257616.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    alt: 'Oversize hoodie giyen model, beton mimari önünde gece görünümü',
     caption: 'Karaköy, 02:00',
     className: 'md:col-span-3 aspect-[4/5]',
   },
@@ -51,6 +51,7 @@ export function Lookbook() {
                 src={look.src}
                 alt={look.alt}
                 fill
+                unoptimized
                 sizes="(min-width: 768px) 50vw, 100vw"
                 className="object-cover grayscale transition-transform duration-700 group-hover:scale-105"
               />

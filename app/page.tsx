@@ -1,3 +1,4 @@
+import { AnnouncementBar } from '@/components/announcement-bar'
 import { SiteHeader } from '@/components/site-header'
 import { Hero } from '@/components/hero'
 import { FeaturedProducts } from '@/components/featured-products'
@@ -10,6 +11,7 @@ import { SiteFooter } from '@/components/site-footer'
 export default function Page() {
   return (
     <>
+      <AnnouncementBar />
       <SiteHeader />
       <main>
         <Hero />

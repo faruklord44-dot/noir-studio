@@ -1,6 +1,9 @@
 import Image from 'next/image'
 import { ArrowDown } from 'lucide-react'
 
+const HERO_IMAGE =
+  'https://images.pexels.com/photos/15127546/pexels-photo-15127546.jpeg?auto=compress&cs=tinysrgb&w=1600'
+
 export function Hero() {
   return (
     <section id="hakkimizda" className="mx-auto max-w-7xl px-4 pt-10 pb-16 md:px-8 md:pt-16 md:pb-24">
@@ -36,18 +39,19 @@ export function Hero() {
         <div className="animate-rise lg:col-span-5" style={{ animationDelay: '200ms' }}>
           <div className="relative aspect-[4/5] overflow-hidden bg-card">
             <Image
-              src="/images/hero.png"
-              alt="Siyah oversize NOIR STUDIO tişörtü giyen model, İstanbul sokağında"
+              src={HERO_IMAGE}
+              alt="Siyah oversize NOIR STUDIO hoodie giyen model, endüstriyel fon önünde"
               fill
               priority
+              unoptimized
               sizes="(min-width: 1024px) 40vw, 100vw"
               className="object-cover grayscale"
             />
             <div className="absolute bottom-0 left-0 flex w-full items-center justify-between bg-ink px-4 py-3 text-ink-foreground">
               <span lang="en" className="text-xs font-semibold uppercase tracking-widest">
-                Noir Essential Tee
+                Studio Hoodie
               </span>
-              <span className="text-xs tracking-widest">799 TL</span>
+              <span className="text-xs tracking-widest">1.499 TL</span>
             </div>
           </div>
         </div>
